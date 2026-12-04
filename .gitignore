@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.idea/
+.vscode/
+
+# Created by train_model.py (run it after cloning)
+model/model.joblib
+model/features.json
